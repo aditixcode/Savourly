@@ -23,10 +23,10 @@ export function CuisineExplorer() {
           <span className="text-xs font-semibold uppercase tracking-wider text-[#174C3C]">
             Cuisine Explorer
           </span>
-          <h2 className="mt-1 font-display text-[30px] font-bold tracking-tight text-[#252923] sm:text-[36px]">
+          <h2 className="mt-1 type-section text-[30px] text-[#252923] sm:text-[38px] lg:text-[42px]">
             Browse by kitchen &amp; craft
           </h2>
-          <p className="mt-1 text-sm text-[#596154]">
+          <p className="mt-1.5 text-[15px] text-[#596154]">
             Pick a cuisine to filter local restaurants across your neighbourhood
           </p>
         </div>

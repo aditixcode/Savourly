@@ -13,10 +13,10 @@ export function BiteTogetherBanner() {
               <Users className="h-3.5 w-3.5" />
               SavourTogether
             </span>
-            <h2 className="mt-3 font-display text-[30px] font-bold leading-tight tracking-tight text-white sm:text-[38px]">
+            <h2 className="mt-3 type-feature text-[28px] text-white sm:text-[34px] lg:text-[38px]">
               Good food is better shared.
             </h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#F7F5EB]/80 sm:text-base">
+            <p className="mt-3 max-w-xl text-[15px] leading-[1.6] text-[#F7F5EB]/80 sm:text-[16px]">
               Create or join a group ordering session, invite friends, contribute dishes to a shared cart, and split the bill effortlessly.
             </p>
           </div>

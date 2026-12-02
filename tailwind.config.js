@@ -17,8 +17,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['"DM Sans"', 'system-ui', '-apple-system', 'sans-serif'],
-        display: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['"Manrope"', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['"Fraunces"', 'Georgia', 'serif'],
+        hand: ['"Caveat"', 'cursive'],
       },
       boxShadow: {
         card: '0 4px 20px -4px rgba(23, 76, 60, 0.07)',

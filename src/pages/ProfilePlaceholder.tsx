@@ -13,7 +13,7 @@ export function ProfilePlaceholder() {
           Savourly Profile
         </span>
 
-        <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-[#252923]">
+        <h1 className="mt-4 type-feature text-[28px] text-[#252923] sm:text-[34px]">
           {user ? `Hello, ${user.name}` : 'Your Savourly Profile'}
         </h1>
 

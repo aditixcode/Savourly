@@ -17,7 +17,7 @@ export function SmartBitePlaceholder() {
           SavourSmart
         </span>
 
-        <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-[#252923] sm:text-4xl">
+        <h1 className="mt-4 type-feature text-[28px] text-[#252923] sm:text-[36px]">
           Meals under {formatINR(budget)}
         </h1>
 

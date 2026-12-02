@@ -11,6 +11,7 @@ interface SearchBarProps {
   onSearchSubmit?: (query: string) => void;
   className?: string;
   showInstantDropdown?: boolean;
+  variant?: 'default' | 'pill';
 }
 
 export function SearchBar({
@@ -19,6 +20,7 @@ export function SearchBar({
   onSearchSubmit,
   className = '',
   showInstantDropdown = true,
+  variant = 'default',
 }: SearchBarProps) {
   const [query, setQuery] = useState(initialQuery);
   const [focused, setFocused] = useState(false);
@@ -76,9 +78,11 @@ export function SearchBar({
     <div ref={wrapperRef} className={`relative w-full ${className}`}>
       <form
         onSubmit={handleSubmit}
-        className="flex items-center rounded-2xl border border-[#DCE3D8] bg-white p-1.5 shadow-card transition-all duration-200 focus-within:border-[#174C3C] focus-within:ring-4 focus-within:ring-[#A8C686]/25"
+        className={`flex items-center border border-[#DCE3D8] bg-white p-1.5 shadow-card transition-all duration-200 focus-within:border-[#174C3C] focus-within:ring-4 focus-within:ring-[#A8C686]/25 ${
+          variant === 'pill' ? 'rounded-full' : 'rounded-2xl'
+        }`}
       >
-        <Search className="ml-3.5 h-5 w-5 shrink-0 text-[#174C3C]" />
+        <Search className="ml-4 h-5 w-5 shrink-0 text-[#252923]/70" />
         <input
           type="text"
           value={query}
@@ -90,14 +94,19 @@ export function SearchBar({
             }
           }}
           placeholder={placeholder}
-          className="w-full bg-transparent px-3 py-2.5 text-sm text-[#252923] placeholder:text-[#596154]/75 focus:outline-none sm:text-base"
+          className="w-full bg-transparent px-3 py-2.5 text-sm text-[#252923] placeholder:text-[#596154]/80 focus:outline-none sm:text-base"
           aria-label="Search restaurants and dishes"
         />
         <button
           type="submit"
-          className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-[#174C3C] px-4 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#103A2D]"
+          aria-label="Search"
+          className={`inline-flex shrink-0 items-center justify-center gap-1.5 bg-[#174C3C] text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#103A2D] ${
+            variant === 'pill'
+              ? 'h-10 w-14 rounded-full sm:w-16'
+              : 'rounded-xl px-4 py-2.5'
+          }`}
         >
-          <span className="hidden sm:inline">Search</span>
+          {variant !== 'pill' && <span className="hidden sm:inline">Search</span>}
           <ArrowRight className="h-4 w-4" />
         </button>
       </form>

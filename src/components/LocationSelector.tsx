@@ -42,7 +42,7 @@ export function LocationSelector({ compact = false, onSelect }: LocationSelector
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="hidden items-center gap-1.5 rounded-xl border border-[#DCE3D8] bg-white px-3 py-1.5 text-left transition-colors duration-200 hover:border-[#174C3C]/50 sm:inline-flex"
+          className="hidden items-center gap-1.5 rounded-full border border-[#DCE3D8]/90 bg-[#FBF9F3] px-3.5 py-1.5 text-left shadow-sm transition-colors duration-200 hover:border-[#174C3C]/50 sm:inline-flex"
           aria-label="Change delivery location"
         >
           <MapPin className="h-4 w-4 shrink-0 text-[#174C3C]" />
@@ -71,7 +71,7 @@ export function LocationSelector({ compact = false, onSelect }: LocationSelector
               aria-label="Select delivery location"
             >
               <div className="flex items-center justify-between">
-                <h3 className="font-display text-xl font-bold text-[#252923]">
+                <h3 className="type-card text-[20px] text-[#252923]">
                   Choose delivery location
                 </h3>
                 <button

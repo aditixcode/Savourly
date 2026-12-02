@@ -40,7 +40,7 @@ export function DishCard({ dish, restaurantName }: DishCardProps) {
           )}
         </div>
 
-        <h3 className="mt-2 line-clamp-1 text-lg font-bold tracking-tight text-[#252923]">
+        <h3 className="mt-2 line-clamp-1 type-card text-[19px] sm:text-[20px] text-[#252923]">
           {dish.name}
         </h3>
 

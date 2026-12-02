@@ -61,7 +61,7 @@ export function RestaurantDetails() {
   if (!restaurant) {
     return (
       <main className="mx-auto max-w-3xl px-4 py-20 text-center">
-        <h1 className="font-display text-2xl font-bold text-[#252923]">
+        <h1 className="type-feature text-[28px] text-[#252923]">
           Restaurant not found
         </h1>
         <p className="mt-2 text-sm text-[#596154]">
@@ -133,7 +133,7 @@ export function RestaurantDetails() {
                 )}
               </div>
 
-              <h1 className="mt-2 font-display text-2xl font-bold tracking-tight text-[#252923] sm:text-3xl">
+              <h1 className="mt-2 type-feature text-[28px] text-[#252923] sm:text-[34px]">
                 {restaurant.name}
               </h1>
               <p className="mt-1 text-sm font-medium text-[#596154]">
@@ -268,7 +268,7 @@ export function RestaurantDetails() {
                       )}
                     </div>
 
-                    <h3 className="mt-2 text-base font-bold text-[#252923] sm:text-lg">
+                    <h3 className="mt-2 type-card text-[19px] sm:text-[21px] text-[#252923]">
                       {item.name}
                     </h3>
 

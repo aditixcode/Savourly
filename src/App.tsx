@@ -36,7 +36,7 @@ function NotFoundPage() {
   return (
     <main className="mx-auto max-w-xl px-4 py-24 text-center">
       <p className="text-sm font-bold tracking-widest text-[#174C3C]">404</p>
-      <h1 className="mt-2 font-display text-3xl font-bold text-[#252923]">
+      <h1 className="mt-2 type-feature text-[30px] text-[#252923] sm:text-[36px]">
         Page not found
       </h1>
       <p className="mt-2 text-sm text-[#596154]">

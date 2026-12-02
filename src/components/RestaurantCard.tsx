@@ -62,7 +62,7 @@ export function RestaurantCard({ restaurant }: RestaurantCardProps) {
 
       <div className="flex flex-1 flex-col p-4 sm:p-5">
         <div className="flex items-start justify-between gap-2">
-          <h3 className="line-clamp-1 text-lg font-bold tracking-tight text-[#252923] transition-colors group-hover:text-[#174C3C]">
+          <h3 className="line-clamp-1 type-card text-[20px] text-[#252923] transition-colors group-hover:text-[#174C3C]">
             {restaurant.name}
           </h3>
           <span className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-[#174C3C] px-2 py-0.5 text-xs font-bold text-white">

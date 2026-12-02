@@ -24,10 +24,10 @@ export function CraveMatchSection() {
             <Sparkles className="h-3.5 w-3.5 text-[#E6B88A]" />
             CraveCompass
           </span>
-          <h2 className="mt-1.5 font-display text-[30px] font-bold leading-tight tracking-tight text-[#252923] sm:text-[36px]">
+          <h2 className="mt-1.5 type-section text-[30px] text-[#252923] sm:text-[38px] lg:text-[42px]">
             Your cravings, your direction.
           </h2>
-          <p className="mt-1.5 max-w-2xl text-sm text-[#596154] sm:text-base">
+          <p className="mt-2 max-w-2xl text-[15px] leading-[1.6] text-[#596154] sm:text-[16px]">
             Select a mood or craving profile to discover personalised kitchens and dishes matched to your preferences.
           </p>
         </div>
@@ -59,7 +59,7 @@ export function CraveMatchSection() {
               </div>
 
               <div className="flex flex-1 flex-col p-4">
-                <h3 className="font-display text-lg font-bold text-[#252923] transition-colors group-hover:text-[#174C3C]">
+                <h3 className="type-card text-[20px] text-[#252923] transition-colors group-hover:text-[#174C3C]">
                   {craving.title}
                 </h3>
                 <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#596154]">

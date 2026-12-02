@@ -154,7 +154,7 @@ export function Explore() {
       {/* Header & Search */}
       <div className="flex flex-col gap-5 border-b border-[#DCE3D8] pb-6 md:flex-row md:items-center md:justify-between">
         <div>
-          <h1 className="font-display text-[30px] font-bold tracking-tight text-[#252923] sm:text-[36px]">
+          <h1 className="type-feature text-[28px] text-[#252923] sm:text-[36px]">
             Explore Restaurants
           </h1>
           <p className="mt-1 text-sm text-[#596154]">
@@ -267,7 +267,7 @@ export function Explore() {
               <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#E8EDE5] text-[#174C3C]">
                 <SearchX className="h-8 w-8" />
               </div>
-              <h2 className="mt-4 font-display text-xl font-bold text-[#252923]">
+              <h2 className="mt-4 type-card text-[20px] text-[#252923]">
                 No restaurants match these filters
               </h2>
               <p className="mt-2 max-w-md text-sm text-[#596154]">
@@ -302,7 +302,7 @@ export function Explore() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mb-4 flex items-center justify-between">
-              <h2 className="font-display text-lg font-bold text-[#252923]">
+              <h2 className="type-card text-[20px] text-[#252923]">
                 Filter Restaurants
               </h2>
               <button

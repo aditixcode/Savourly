@@ -30,10 +30,10 @@ export function SmartBiteSection() {
               <Wallet className="h-3.5 w-3.5" />
               SavourSmart
             </span>
-            <h2 className="mt-3 font-display text-[28px] font-bold leading-tight tracking-tight text-[#252923] sm:text-[34px]">
+            <h2 className="mt-3 type-feature text-[28px] text-[#252923] sm:text-[34px] lg:text-[36px]">
               More flavour. Less spending.
             </h2>
-            <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#596154] sm:text-base">
+            <p className="mt-2 max-w-xl text-[15px] leading-[1.6] text-[#596154] sm:text-[16px]">
               Specify your budget and discover meals that fit your spending limit, including estimated checkout costs.
             </p>
           </div>

@@ -36,7 +36,7 @@ export function MyOrders() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
       <div className="border-b border-[#DCE3D8] pb-5">
-        <h1 className="font-display text-[30px] font-bold tracking-tight text-[#252923] sm:text-[34px]">
+        <h1 className="type-feature text-[28px] text-[#252923] sm:text-[34px]">
           My Orders
         </h1>
         <p className="mt-1 text-sm text-[#596154]">
@@ -49,7 +49,7 @@ export function MyOrders() {
           <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#E8EDE5] text-[#174C3C]">
             <Package className="h-8 w-8" />
           </div>
-          <h2 className="mt-4 font-display text-xl font-bold text-[#252923]">
+          <h2 className="mt-4 type-card text-[20px] text-[#252923]">
             No orders yet
           </h2>
           <p className="mt-2 max-w-md text-sm text-[#596154]">

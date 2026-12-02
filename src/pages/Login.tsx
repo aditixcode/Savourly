@@ -19,7 +19,7 @@ export function Login() {
           <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#174C3C] text-xl font-bold text-[#E6B88A]">
             {user.name.charAt(0).toUpperCase()}
           </div>
-          <h1 className="mt-4 font-display text-2xl font-bold text-[#252923]">
+          <h1 className="mt-4 type-card text-[22px] text-[#252923]">
             Signed in as {user.name}
           </h1>
           <p className="mt-1 text-sm text-[#596154]">{user.email}</p>
@@ -78,7 +78,7 @@ export function Login() {
           <BrandLogo size="lg" />
         </div>
 
-        <h1 className="mt-5 text-center font-display text-2xl font-bold text-[#252923]">
+        <h1 className="mt-5 text-center type-feature text-[26px] text-[#252923]">
           Welcome back
         </h1>
         <p className="mt-1 text-center text-sm text-[#596154]">

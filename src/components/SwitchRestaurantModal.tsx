@@ -29,7 +29,7 @@ export function SwitchRestaurantModal() {
             </div>
             <h3
               id="switch-restaurant-title"
-              className="mt-4 font-display text-xl font-bold text-[#252923]"
+              className="mt-4 type-card text-[20px] text-[#252923]"
             >
               Replace items in cart?
             </h3>

@@ -64,7 +64,7 @@ export function OrderConfirmation() {
   if (!order) {
     return (
       <main className="mx-auto max-w-3xl px-4 py-20 text-center">
-        <h1 className="font-display text-2xl font-bold text-[#252923]">
+        <h1 className="type-feature text-[26px] text-[#252923] sm:text-[30px]">
           Order not found
         </h1>
         <p className="mt-2 text-sm text-[#596154]">
@@ -106,7 +106,7 @@ export function OrderConfirmation() {
               <span className="inline-block rounded-lg bg-[#E6B88A]/45 px-2.5 py-0.5 font-mono text-xs font-bold text-[#252923]">
                 Order ID: {order.id}
               </span>
-              <h1 className="mt-2 font-display text-2xl font-bold text-[#252923] sm:text-[28px]">
+              <h1 className="mt-2 type-feature text-[26px] text-[#252923] sm:text-[32px]">
                 {isDelivered
                   ? 'Order Delivered'
                   : 'Thank you! Your order is confirmed'}

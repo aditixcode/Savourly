@@ -16,10 +16,10 @@ export function PopularDishes() {
           <span className="text-xs font-semibold uppercase tracking-wider text-[#174C3C]">
             Most Reordered
           </span>
-          <h2 className="mt-1 font-display text-[30px] font-bold tracking-tight text-[#252923] sm:text-[36px]">
+          <h2 className="mt-1 type-section text-[30px] text-[#252923] sm:text-[38px] lg:text-[42px]">
             Popular dishes right now
           </h2>
-          <p className="mt-1 text-sm text-[#596154]">
+          <p className="mt-1.5 text-[15px] text-[#596154]">
             Signature plates loved across your neighbourhood — add straight to your bag
           </p>
         </div>

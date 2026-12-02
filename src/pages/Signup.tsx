@@ -50,7 +50,7 @@ export function Signup() {
           <BrandLogo size="lg" />
         </div>
 
-        <h1 className="mt-5 text-center font-display text-2xl font-bold text-[#252923]">
+        <h1 className="mt-5 text-center type-feature text-[26px] text-[#252923]">
           Create your Savourly account
         </h1>
         <p className="mt-1 text-center text-sm text-[#596154]">

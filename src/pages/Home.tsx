@@ -1,4 +1,5 @@
 import { HeroSection } from '../components/HeroSection';
+import { FeatureDiscoveryStrip } from '../components/FeatureDiscoveryStrip';
 import { CraveMatchSection } from '../components/CraveMatchSection';
 import { SmartBiteSection } from '../components/SmartBiteSection';
 import { CuisineExplorer } from '../components/CuisineExplorer';
@@ -10,21 +11,23 @@ import { PopularDishes } from '../components/PopularDishes';
 export function Home() {
   return (
     <main>
-      {/* 2. Hero */}
+      {/* Hero — Culinary Canvas */}
       <HeroSection />
-      {/* 3. CraveMatch */}
+      {/* Unified Feature Discovery Strip */}
+      <FeatureDiscoveryStrip />
+      {/* CraveCompass */}
       <CraveMatchSection />
-      {/* 4. SmartBite */}
+      {/* SavourSmart */}
       <SmartBiteSection />
-      {/* 5. Cuisine Explorer */}
+      {/* Cuisine Explorer */}
       <CuisineExplorer />
-      {/* 6. BiteStories */}
+      {/* The Savour Edit */}
       <BiteStoriesSection />
-      {/* 7. Featured Restaurants */}
+      {/* Featured Restaurants */}
       <FeaturedRestaurants />
-      {/* 8. BiteTogether */}
+      {/* SavourTogether */}
       <BiteTogetherBanner />
-      {/* 9. Popular Dishes */}
+      {/* Popular Dishes */}
       <PopularDishes />
     </main>
   );

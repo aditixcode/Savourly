@@ -278,7 +278,7 @@ export function Footer() {
               aria-modal="true"
             >
               <div className="flex items-center justify-between border-b border-[#DCE3D8] pb-3">
-                <h3 className="font-display text-xl font-bold text-[#252923]">
+                <h3 className="type-card text-[20px] text-[#252923]">
                   {INFO_CONTENT[topic].title}
                 </h3>
                 <button

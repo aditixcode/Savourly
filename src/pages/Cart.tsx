@@ -55,7 +55,7 @@ export function Cart() {
           <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-[#E8EDE5] text-[#174C3C]">
             <ShoppingBag className="h-10 w-10" />
           </div>
-          <h1 className="mt-5 font-display text-2xl font-bold text-[#252923]">
+          <h1 className="mt-5 type-feature text-[26px] text-[#252923] sm:text-[30px]">
             Your Savourly cart is empty
           </h1>
           <p className="mt-2 max-w-md text-sm text-[#596154]">
@@ -85,7 +85,7 @@ export function Cart() {
     <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#DCE3D8] pb-5">
         <div>
-          <h1 className="font-display text-[30px] font-bold tracking-tight text-[#252923] sm:text-[34px]">
+          <h1 className="type-feature text-[28px] text-[#252923] sm:text-[34px]">
             Your Cart
           </h1>
           <p className="mt-1 flex items-center gap-1.5 text-sm text-[#596154]">
@@ -245,7 +245,7 @@ export function Cart() {
         {/* Right: Bill Summary */}
         <div className="lg:col-span-5">
           <div className="sticky top-24 rounded-[20px] border border-[#DCE3D8] bg-white p-6 shadow-card">
-            <h2 className="font-display text-xl font-bold text-[#252923]">Bill Details</h2>
+            <h2 className="type-card text-[20px] text-[#252923]">Bill Details</h2>
 
             <div className="mt-4 space-y-3 border-b border-[#DCE3D8] pb-4 text-sm">
               <div className="flex justify-between text-[#596154]">

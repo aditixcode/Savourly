@@ -26,7 +26,7 @@ export function StoriesPlaceholder() {
             <p className="mt-3 text-xs font-medium text-[#596154]">
               {activeStory.publishedAt} • {activeStory.readTime}
             </p>
-            <h1 className="mt-2 font-display text-3xl font-bold leading-tight text-[#252923] sm:text-4xl">
+            <h1 className="mt-2 type-feature text-[28px] text-[#252923] sm:text-[36px]">
               {activeStory.title}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#596154]">
@@ -66,7 +66,7 @@ export function StoriesPlaceholder() {
             <BookOpen className="h-3.5 w-3.5" />
             The Savour Edit
           </span>
-          <h1 className="mt-1 font-display text-3xl font-bold text-[#252923] sm:text-4xl">
+          <h1 className="mt-1 type-feature text-[28px] text-[#252923] sm:text-[36px]">
             Every dish has a story.
           </h1>
         </div>
@@ -92,7 +92,7 @@ export function StoriesPlaceholder() {
             </div>
             <div className="p-5">
               <span className="text-xs font-semibold text-[#174C3C]">{story.category}</span>
-              <h2 className="mt-1.5 font-display text-lg font-bold text-[#252923] group-hover:text-[#174C3C]">
+              <h2 className="mt-1.5 type-card text-[20px] text-[#252923] group-hover:text-[#174C3C]">
                 {story.title}
               </h2>
               <p className="mt-2 line-clamp-2 text-xs text-[#596154]">{story.excerpt}</p>

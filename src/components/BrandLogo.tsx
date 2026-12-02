@@ -62,7 +62,7 @@ export function BrandLogo({
       {!iconOnly && (
         <div className="flex flex-col leading-none">
           <span
-            className={`${textSize} font-display font-bold tracking-tight ${
+            className={`${textSize} font-display font-semibold tracking-tight ${
               darkBg ? 'text-white' : 'text-[#174C3C]'
             }`}
           >

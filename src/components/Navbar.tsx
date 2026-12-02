@@ -70,8 +70,8 @@ export function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-[#DCE3D8] bg-[#F7F5EB]/95 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:h-[72px] sm:px-6 lg:px-8">
+      <header className="sticky top-0 z-40 border-b border-[#DCE3D8]/40 bg-[#F7F5EB]/90 backdrop-blur-md">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:h-[76px] sm:px-6 lg:px-8">
           {/* Left: Brand Logo + Location Selector */}
           <div className="flex items-center gap-3 sm:gap-5">
             <BrandLogo />
@@ -79,7 +79,7 @@ export function Navbar() {
           </div>
 
           {/* Center: Clean Editorial Navigation */}
-          <nav className="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
+          <nav className="hidden items-center gap-6 lg:flex lg:gap-8" aria-label="Primary navigation">
             <NavLink to="/" end className={navLinkClass}>
               Home
             </NavLink>
@@ -99,11 +99,11 @@ export function Navbar() {
           </nav>
 
           {/* Right: Search, Cart, Profile / Login */}
-          <div className="flex items-center gap-2 sm:gap-3">
+          <div className="flex items-center gap-2 sm:gap-2.5">
             <button
               type="button"
               onClick={() => setSearchModalOpen(true)}
-              className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#DCE3D8] bg-white text-[#174C3C] transition-colors duration-200 hover:border-[#174C3C] hover:bg-[#E8EDE5]/60"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE3D8]/90 bg-white/90 text-[#252923] shadow-sm transition-colors duration-200 hover:border-[#174C3C] hover:text-[#174C3C]"
               aria-label="Search food and restaurants"
             >
               <Search className="h-4 w-4" />
@@ -111,7 +111,7 @@ export function Navbar() {
 
             <Link
               to="/cart"
-              className="relative flex h-10 items-center gap-2 rounded-xl border border-[#DCE3D8] bg-white px-3 text-sm font-semibold text-[#252923] transition-colors duration-200 hover:border-[#174C3C] hover:text-[#174C3C]"
+              className="relative flex h-10 items-center gap-2 rounded-full border border-[#DCE3D8]/90 bg-white/90 px-4 text-sm font-semibold text-[#252923] shadow-sm transition-colors duration-200 hover:border-[#174C3C] hover:text-[#174C3C]"
               aria-label={`Shopping cart with ${totalItems} items`}
             >
               <ShoppingBag className="h-4 w-4 text-[#174C3C]" />
@@ -128,7 +128,7 @@ export function Navbar() {
                 <button
                   type="button"
                   onClick={() => setProfileMenuOpen((v) => !v)}
-                  className="inline-flex h-10 items-center gap-2 rounded-xl bg-[#174C3C] px-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#103A2D]"
+                  className="inline-flex h-10 items-center gap-2 rounded-full bg-[#174C3C] px-4 text-sm font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-[#103A2D]"
                 >
                   <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#A8C686] text-xs font-bold text-[#174C3C]">
                     {user.name.charAt(0).toUpperCase()}
@@ -191,7 +191,7 @@ export function Navbar() {
             ) : (
               <Link
                 to="/profile"
-                className="hidden h-10 items-center gap-1.5 rounded-xl bg-[#174C3C] px-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#103A2D] sm:inline-flex"
+                className="hidden h-10 items-center gap-1.5 rounded-full bg-[#174C3C] px-4 text-sm font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-[#103A2D] sm:inline-flex"
               >
                 <User className="h-4 w-4" />
                 <span>Profile</span>
@@ -201,7 +201,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => setMobileOpen((v) => !v)}
-              className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#DCE3D8] bg-white text-[#252923] md:hidden"
+              className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#DCE3D8] bg-white text-[#252923] lg:hidden"
               aria-label="Toggle navigation menu"
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -217,7 +217,7 @@ export function Navbar() {
               animate={{ height: 'auto', opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="overflow-hidden border-t border-[#DCE3D8] bg-white md:hidden"
+              className="overflow-hidden border-t border-[#DCE3D8] bg-white lg:hidden"
             >
               <div className="space-y-2 px-4 py-4">
                 <LocationSelector compact onSelect={() => setMobileOpen(false)} />
@@ -227,7 +227,10 @@ export function Navbar() {
                     Home
                   </NavLink>
                   <NavLink to="/explore" className="rounded-xl px-3 py-2.5 text-sm font-semibold text-[#252923] hover:bg-[#E8EDE5]">
-                    Explore Restaurants
+                    Explore
+                  </NavLink>
+                  <NavLink to="/cravematch" className="rounded-xl px-3 py-2.5 text-sm font-semibold text-[#252923] hover:bg-[#E8EDE5]">
+                    CraveCompass
                   </NavLink>
                   <NavLink to="/stories" className="rounded-xl px-3 py-2.5 text-sm font-semibold text-[#252923] hover:bg-[#E8EDE5]">
                     The Savour Edit
@@ -331,7 +334,7 @@ export function Navbar() {
                     <TicketPercent className="h-5 w-5" />
                   </span>
                   <div>
-                    <h3 className="font-display text-xl font-bold text-[#252923]">
+                    <h3 className="type-card text-[20px] text-[#252923]">
                       Curated Savourly Offers
                     </h3>
                     <p className="text-xs text-[#596154]">
@@ -361,7 +364,7 @@ export function Navbar() {
                         <span className="inline-block rounded-lg bg-[#E6B88A] px-2 py-0.5 text-[11px] font-bold text-[#252923]">
                           {offer.tag}
                         </span>
-                        <h4 className="mt-2.5 font-display text-lg font-bold text-[#252923]">
+                        <h4 className="mt-2.5 type-card text-[19px] text-[#252923]">
                           {offer.title}
                         </h4>
                         <p className="mt-1 text-xs text-[#596154]">{offer.description}</p>

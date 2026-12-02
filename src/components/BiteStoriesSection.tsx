@@ -15,10 +15,10 @@ export function BiteStoriesSection() {
               <BookOpen className="h-3.5 w-3.5" />
               The Savour Edit
             </span>
-            <h2 className="mt-1 font-display text-[30px] font-bold tracking-tight text-[#252923] sm:text-[36px]">
+            <h2 className="mt-1 type-section text-[30px] text-[#252923] sm:text-[38px] lg:text-[42px]">
               Every dish has a story.
             </h2>
-            <p className="mt-1 text-sm text-[#596154]">
+            <p className="mt-1.5 text-[15px] text-[#596154]">
               Curated signature dishes, hidden restaurants, regional favourites, and stories from local kitchens
             </p>
           </div>
@@ -58,7 +58,7 @@ export function BiteStoriesSection() {
                   <span>•</span>
                   <span>{story.readTime}</span>
                 </div>
-                <h3 className="mt-2 font-display text-xl font-bold leading-snug text-[#252923] transition-colors group-hover:text-[#174C3C]">
+                <h3 className="mt-2 type-card text-[20px] sm:text-[22px] text-[#252923] transition-colors group-hover:text-[#174C3C]">
                   {story.title}
                 </h3>
                 <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[#596154]">

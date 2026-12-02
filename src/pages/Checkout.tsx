@@ -84,7 +84,7 @@ export function Checkout() {
   if (items.length === 0) {
     return (
       <main className="mx-auto max-w-3xl px-4 py-20 text-center">
-        <h1 className="font-display text-2xl font-bold text-[#252923]">
+        <h1 className="type-feature text-[26px] text-[#252923] sm:text-[30px]">
           Your cart is empty
         </h1>
         <p className="mt-2 text-sm text-[#596154]">
@@ -191,7 +191,7 @@ export function Checkout() {
             <ArrowLeft className="h-3.5 w-3.5" />
             Back to Cart
           </Link>
-          <h1 className="mt-1 font-display text-[30px] font-bold tracking-tight text-[#252923] sm:text-[34px]">
+          <h1 className="mt-1 type-feature text-[28px] text-[#252923] sm:text-[34px]">
             Checkout
           </h1>
         </div>
@@ -484,7 +484,7 @@ export function Checkout() {
         {/* Right Column: Order Summary */}
         <div className="lg:col-span-5">
           <div className="sticky top-24 rounded-[20px] border border-[#DCE3D8] bg-white p-6 shadow-card">
-            <h2 className="font-display text-xl font-bold text-[#252923]">
+            <h2 className="type-card text-[20px] text-[#252923]">
               Order Summary
             </h2>
             <p className="mt-0.5 text-xs font-semibold text-[#174C3C]">
